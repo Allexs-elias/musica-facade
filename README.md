@@ -18,4 +18,4 @@ python sin_patron.py
 
 ## Integrantes
 Omar Alejandro Elias Banderas 
-Alesi Victoria Castro Barreda
+Alesi Victoria Castro Barreda{ñ}ñ
